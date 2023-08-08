@@ -8,6 +8,7 @@
     fix: Bug fixes, e.g., fix/login-button-alignment.
     chore: Regular code maintenance tasks, e.g., chore/update-dependencies.
     refactor: Code refactoring tasks, e.g., refactor/use-hooks-in-login.
+    arch: 
     style: Styling and cosmetic code changes, e.g., style/revise-login-css.
     test: Adding or updating tests, e.g., test/add-login-tests.
 
